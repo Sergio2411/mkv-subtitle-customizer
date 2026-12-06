@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Videos y copias de seguridad temporales
+*.mkv
+*.mp4
+*.backup_softsub
+.burned_*
+*.mkvmerge.tmp.mkv
+
+# Entorno y sistema
+.DS_Store
+Thumbs.db
+*.tmp

@@ -1,0 +1,8 @@
+1
+00:00:00,000 --> 00:00:05,000
+<font face="DejaVu Sans" size="28" color="#99e6ff"><b>ESTACIÓN CENTRAL - SECTOR 7</b></font>
+
+2
+00:00:00,000 --> 00:00:05,000
+<font face="DejaVu Sans" size="30"><b>¿De verdad crees que podremos cruzar antes del amanecer?</b></font>
+
